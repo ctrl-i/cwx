@@ -1,5 +1,24 @@
 {
   "files": [
-    "all_time.json", "aurora_alerts.json", "forecasts.json", "provider_accuracy.json", "latest.json", "metoffice_alerts.json", "past_month.json", "past_week.json", "rivers.json", "this_month.json", "this_week.json", "this_year.json", "today.json", "weather_events.json", "yesterday.json", "wind.json", "coastline.json", "metric_data.json", "past_year.json"
+    { "name": "all_time.json", "kind": "json", "policy": "startup" },
+    { "name": "aurora_alerts.json", "kind": "json", "policy": "startup" },
+    { "name": "coastline.json", "kind": "json", "policy": "startup" },
+    { "name": "facts.ics", "kind": "text", "policy": "startup" },
+    { "name": "forecasts.json", "kind": "json", "policy": "startup" },
+    { "name": "latest.json", "kind": "json", "policy": "startup" },
+    { "name": "metoffice_alerts.json", "kind": "json", "policy": "startup" },
+    { "name": "metric_data.json", "kind": "json", "policy": "startup" },
+    { "name": "past_month.json", "kind": "json", "policy": "startup" },
+    { "name": "past_week.json", "kind": "json", "policy": "startup" },
+    { "name": "past_year.json", "kind": "json", "policy": "startup" },
+    { "name": "provider_accuracy.json", "kind": "json", "policy": "lazy" },
+    { "name": "rivers.json", "kind": "json", "policy": "startup" },
+    { "name": "this_month.json", "kind": "json", "policy": "startup" },
+    { "name": "this_week.json", "kind": "json", "policy": "startup" },
+    { "name": "this_year.json", "kind": "json", "policy": "startup" },
+    { "name": "today.json", "kind": "json", "policy": "startup" },
+    { "name": "weather_events.json", "kind": "json", "policy": "startup" },
+    { "name": "wind.json", "kind": "json", "policy": "startup" },
+    { "name": "yesterday.json", "kind": "json", "policy": "startup" }
   ]
 }
